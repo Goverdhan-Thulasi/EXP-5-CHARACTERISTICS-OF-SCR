@@ -68,3 +68,10 @@ Forward breakover voltage, VBO = 11.5 V.
 Holding voltage, VH = 0.72 V.
 Holding current, IH = 12.4 mA.
 
+
+
+## Simulation output
+
+### SCR output
+
+![SCR transient output from LTspice](results/scr-output.png)
